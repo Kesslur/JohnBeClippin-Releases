@@ -15,6 +15,12 @@ A portable audio replay recorder for **Windows 11 x64**. Save the last few secon
 
 Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift + wheel** pans across the clip. **+** and **−** center the view on your selection. **Fit** restores the full timeline. You can zoom into a quarter-second window and drag either edge of the selection to trim it. Preview and export use the entire selection.
 
+## Boost quiet clips
+
+In **Trim & export**, highlight the sound and choose **Auto** to boost that section of the checked tracks. Use **Preview** and adjust **Volume** from −24 to +24 dB while listening. A stereo limiter controls peaks when boosting. **Play** uses the same setting for the entire clip, so start with your speakers low. **Reset** returns to 0 dB.
+
+**Export** saves a new MP3 with your adjustment. Your original files stay untouched. Each time you open the editor, the volume starts at 0 dB.
+
 ## Microphone and startup
 
 The microphone starts off. Choose **Push to talk** to include your voice only while holding your Discord or in-game shortcut. **Mic live** confirms a signal. After release, **Mic in replay** confirms your voice is in the buffer. Use **You · Mic** to include or mute it in the editor.
