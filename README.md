@@ -11,6 +11,12 @@ A portable audio replay recorder for **Windows 11 x64**. Save the last few secon
 3. Press **Home** to save a clip. You can change this shortcut in the app.
 4. Open **Trim & export**, select the tracks you want, and preview up to 4.9 seconds before exporting.
 
+## Zoom and trim
+
+Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift + wheel** pans across the clip. **+** and **−** center the view on your selection. **Fit** restores the full timeline. You can zoom into a quarter-second window and drag either edge of the selection to trim it. Preview and export use the entire selection.
+
+## Microphone and startup
+
 The microphone starts off. Choose **Push to talk** to include your voice only while holding your Discord or in-game shortcut. **Mic live** confirms a signal. After release, **Mic in replay** confirms your voice is in the buffer. Use **You · Mic** to include or mute it in the editor.
 
 JohnBeClippin can run in the tray at sign-in. You can turn this off in Settings. Record others only with their permission.
