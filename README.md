@@ -1,0 +1,18 @@
+# JohnBeClippin
+
+A portable audio replay recorder for **Windows 11 x64**. Save the last few seconds of PC audio, choose which tracks to include, and export an MP3 for Discord Soundboard.
+
+**[Download JohnBeClippin.exe](https://github.com/Kesslur/JohnBeClippin-Releases/releases/latest/download/JohnBeClippin.exe)** · [Release notes and SHA-256](https://github.com/Kesslur/JohnBeClippin-Releases/releases/latest)
+
+## Get started
+
+1. Put the executable in a folder where you want to keep it. If you’re updating, exit the running copy before replacing it.
+2. Launch JohnBeClippin and choose a clips folder. Set the replay length up to five minutes.
+3. Press **Home** to save a clip. You can change this shortcut in the app.
+4. Open **Trim & export**, select the tracks you want, and preview up to 4.9 seconds before exporting.
+
+The microphone starts off. Choose **Push to talk** to include your voice only while holding your Discord or in-game shortcut. **Mic live** confirms a signal. After release, **Mic in replay** confirms your voice is in the buffer. Use **You · Mic** to include or mute it in the editor.
+
+JohnBeClippin can run in the tray at sign-in. You can turn this off in Settings. Record others only with their permission.
+
+The executable is unsigned, so Windows may display an unknown publisher warning. The release notes include a SHA-256 checksum for the download.
