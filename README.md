@@ -13,6 +13,12 @@ A portable audio replay recorder for **Windows 11 x64**. Save the last few secon
 3. Press **Home** to save a clip. You can change this shortcut in the app.
 4. Open **Trim & export**, select the tracks you want, and preview up to 4.9 seconds before exporting.
 
+## Browse your clips
+
+In the editor, **Next** opens the next older recording and **Previous** moves toward newer recordings. Browse beyond the home screen’s 40 clips. The timestamp shows which recording is open. Switching clips starts a fresh edit, so export any cut you want to keep first.
+
+![Browsing a recording in the editor](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.7.8/docs/navigation.png)
+
 ## Zoom and trim
 
 Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift + wheel** pans across the clip. **+** and **−** center the view on your selection. **Fit** restores the full timeline. You can zoom into a quarter-second window and drag either edge of the selection to trim it. Preview and export use the entire selection.
@@ -21,7 +27,7 @@ Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift +
 
 Check **Discord** and **You · Mic** in **Trim & export**. Use the slider under each track to change its volume. Try +6 dB on a quiet Discord track and −6 dB on a loud mic. Click a dB value to reset that track. **Master** changes the whole mix. **Auto** uses the adjusted selection. Solo and mute keep each track’s level until you leave the editor.
 
-![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.7.7/docs/balance.png)
+![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.7.8/docs/balance.png)
 
 ## Boost quiet clips
 
@@ -31,7 +37,7 @@ In **Trim & export**, highlight the sound and choose **Auto** to boost that sect
 
 ## Delete a recording
 
-In the editor, choose **Delete** beside **Show files**. Confirm to move the entire recording folder and its exports to the Recycle Bin. **Cancel** or **Esc** keeps your current edit. This button only appears for recordings in the active clips folder.
+In the editor, choose **Delete** beside **Show files**. Confirm to move the entire recording folder and its exports to the Recycle Bin. The editor opens the next older clip, or the nearest newer one if you deleted the oldest. When none remain, you return to **All clips**. **Cancel** or **Esc** keeps your current edit. This button only appears for recordings in the active clips folder.
 
 ## Microphone and startup
 
@@ -45,4 +51,4 @@ The executable is unsigned, so Windows may display an unknown publisher warning.
 
 Every release has a Windows executable and the source for that version. The first version used the name JohnClipper.
 
-[v1.7.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.6) · [v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
+[v1.7.7](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.7) · [v1.7.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.6) · [v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
