@@ -21,13 +21,17 @@ Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift +
 
 Check **Discord** and **You · Mic** in **Trim & export**. Use the slider under each track to change its volume. Try +6 dB on a quiet Discord track and −6 dB on a loud mic. Click a dB value to reset that track. **Master** changes the whole mix. **Auto** uses the adjusted selection. Solo and mute keep each track’s level until you leave the editor.
 
-![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.7.6/docs/balance.png)
+![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.7.7/docs/balance.png)
 
 ## Boost quiet clips
 
 In **Trim & export**, highlight the sound and choose **Auto** to boost that section of the checked tracks. Use **Preview** and adjust **Master** (or **Volume** for one track) from −24 to +24 dB while listening. A stereo limiter controls peaks when boosting. **Play** uses the same setting for the entire clip, so start with your speakers low. **Reset** returns to 0 dB.
 
 **Export** saves a new MP3 with your adjustment. Your original files stay untouched. Each time you open the editor, the volume starts at 0 dB.
+
+## Delete a recording
+
+In the editor, choose **Delete** beside **Show files**. Confirm to move the entire recording folder and its exports to the Recycle Bin. **Cancel** or **Esc** keeps your current edit. This button only appears for recordings in the active clips folder.
 
 ## Microphone and startup
 
@@ -41,4 +45,4 @@ The executable is unsigned, so Windows may display an unknown publisher warning.
 
 Every release has a Windows executable and the source for that version. The first version used the name JohnClipper.
 
-[v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
+[v1.7.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.6) · [v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
