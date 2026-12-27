@@ -15,7 +15,7 @@ A portable audio replay recorder for **Windows 11 x64**. Save the last few secon
 
 Use **Split by app** beside **PC audio** to save separate app tracks. In the editor, each selected track’s slider matches its waveform color.
 
-![The recorder and recent clips](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/home.png)
+![The recorder and recent clips](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/home.png)
 
 ## Browse your clips
 
@@ -23,7 +23,7 @@ The number beside **Recent clips** counts all saved recordings in the current fo
 
 In the editor, **Next** opens the next older recording and **Previous** moves toward newer recordings. Browse beyond the home screen’s 40 clips. The timestamp shows which recording is open. Switching clips starts a fresh edit, so export any cut you want to keep first.
 
-![Browsing a recording in the editor](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/navigation.png)
+![Browsing a recording in the editor](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/navigation.png)
 
 ## Cut and combine audio
 
@@ -33,13 +33,13 @@ Choose **Add audio** and pick a recent recording, the original clip, or a local 
 
 Use **Export mix MP3** to save the highlight before leaving the editor. Edits are temporary and your original files stay unchanged.
 
-![Two sources ready to export as one MP3](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/combined.png)
+![Two sources ready to export as one MP3](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/combined.png)
 
 ## Zoom and trim
 
 Drag any edge or corner to resize the window. Double-click the title bar to maximize or restore it. Wide views show more waveform detail and extra timestamps. The app remembers your window size.
 
-![Wide editor with four aligned audio tracks](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/wide.png)
+![Wide editor with four aligned audio tracks](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/wide.png)
 
 Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift + wheel** pans across the clip. **+** and **−** center the view on your selection. **Fit** restores the full timeline. You can zoom into a quarter-second window and drag either edge of the selection to trim it. Preview and export use the entire selection.
 
@@ -47,7 +47,7 @@ Point at a waveform and scroll up to zoom in. Scroll down to zoom out. **Shift +
 
 Check **Discord** and **You · Mic** in **Trim & export**. Use the slider under each track to change its volume. Try +6 dB on a quiet Discord track and −6 dB on a loud mic. Click a dB value to reset that track. **Master** changes the whole mix. **Auto** uses the adjusted selection. Solo and mute keep each track’s level until you leave the editor.
 
-![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/balance.png)
+![Separate Discord and microphone volume controls](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/balance.png)
 
 ## Boost quiet clips
 
@@ -69,16 +69,16 @@ The executable is unsigned, so Windows may display an unknown publisher warning.
 
 ## Check for updates
 
-JohnBeClippin checks GitHub at launch by default. If a newer version is available, read **What’s new** in the app and choose **Update & restart** or **Later**. Use **Full notes on GitHub** for the complete release. At Windows sign-in the app stays in the tray and sends an update notification. Turn off **Settings → Check for updates at startup** to keep checks manual.
+By default, JohnBeClippin checks GitHub 30 seconds after launch. **Settings → Check for updates** checks immediately and cancels any pending startup check. If a newer version is available, read **What’s new** in the app and choose **Update & restart** or **Later**. Use **Full notes on GitHub** for the complete release. At Windows sign-in the app stays in the tray and sends an update notification. Turn off **Settings → Check for updates at startup** to keep checks manual.
 
 You can also use **Settings → Check for updates**. Starting with v1.8.5, both checks wait for you to accept before downloading. Save your replay before updating. The app keeps a backup of the previous executable. Saved clips and settings stay in place. Restarting clears unsaved replay audio. Versions before v1.8.3 need one manual update.
 
-[Example update prompt with simulated notes](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/update.png)
+[Example update prompt with simulated notes](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/update.png)
 
-![Check for updates in Settings](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.0/docs/settings.png)
+![Check for updates in Settings](https://raw.githubusercontent.com/Kesslur/JohnBeClippin/v1.9.1/docs/settings.png)
 
 ## Previous versions
 
 Every release has a Windows executable and the source for that version. The first version used the name JohnClipper.
 
-[v1.8.7](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.7) · [v1.8.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.6) · [v1.8.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.5) · [v1.8.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.4) · [v1.8.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.3) · [v1.8.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.2) · [v1.8.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.1) · [v1.8.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.0) · [v1.7.8](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.8) · [v1.7.7](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.7) · [v1.7.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.6) · [v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
+[v1.9.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.9.0) · [v1.8.7](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.7) · [v1.8.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.6) · [v1.8.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.5) · [v1.8.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.4) · [v1.8.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.3) · [v1.8.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.2) · [v1.8.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.1) · [v1.8.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.8.0) · [v1.7.8](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.8) · [v1.7.7](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.7) · [v1.7.6](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.6) · [v1.7.5](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.5) · [v1.7.4](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.4) · [v1.7.3](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.3) · [v1.7.2](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.2) · [v1.7.1](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.1) · [v1.7.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.7.0) · [v1.6.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.6.0) · [v1.5.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.5.0) · [v1.4.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.4.0) · [v1.3.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.3.0) · [v1.2.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.2.0) · [v1.1.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.1.0) · [JohnClipper v1.0.0](https://github.com/Kesslur/JohnBeClippin/releases/tag/v1.0.0)
